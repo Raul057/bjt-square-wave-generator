@@ -25,4 +25,4 @@ Designed, simulated, and laid out in the **OrCAD** suite, demonstrating end-to-e
 ![PSpice Simulation](simulation.jpg)
 
 ### PCB Layout
-![PCB Layout](layout.jpg)
+![PCB Layout](Layout.jpg)
