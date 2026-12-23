@@ -18,7 +18,11 @@ Designed, simulated, and laid out in the **OrCAD** suite, demonstrating end-to-e
 - **OrCAD PCB Editor** (Layout & routing)
 
 ## Visuals & Files
-*(Upload screenshots of your schematic, PSpice waveform, and PCB layout here)*
-- `schematic.png` – Complete circuit schematic
-- `simulation.png` – Output square wave from PSpice
-- `pcb_layout.png` – Final PCB layout before fabrication
+### Circuit Schematic
+![Circuit Schematic](schematic.jpg)
+
+### PSpice Simulation
+![PSpice Simulation](simulation.jpg)
+
+### PCB Layout
+![PCB Layout](layout.jpg)
