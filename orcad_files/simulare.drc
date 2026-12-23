@@ -1,0 +1,14 @@
+Date and Time : 11/16/26 10:54:46
+
+--------------------------------------------------
+Checking Schematic: SCHEMATIC1
+--------------------------------------------------
+Checking Electrical Rules 
+
+Checking For Single Node Nets
+
+Checking For Unconnected Bus Nets
+WARNING(ORCAP-1595): Two wires/busses of different nets intersect visually, yet nets are not connected N37904 
+                    SCHEMATIC1, PAGE1  (3.00, 3.10) 
+WARNING(ORCAP-1595): Two wires/busses of different nets intersect visually, yet nets are not connected N37904 
+                    SCHEMATIC1, PAGE1  (3.00, 3.10) 
